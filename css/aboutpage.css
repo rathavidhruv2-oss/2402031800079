@@ -1,0 +1,174 @@
+
+body {
+    background-color: #000;
+    color: #fff;
+    margin: 0;
+    font-family: 'Host Grotesk', sans-serif;
+}
+
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 0 120px 0;
+    gap: 60px;
+}
+
+.hero-left {
+    flex: 1.2;
+}
+
+.hero-left h1 {
+    font-size: 56px;
+    line-height: 1.1;
+    font-weight: 500;
+    margin-bottom: 30px;
+    letter-spacing: -1.5px;
+    color: #ffffff;
+}
+
+.hero-left p {
+    color: #999;
+    line-height: 1.6;
+    font-size: 18px;
+    max-width: 520px;
+    margin-bottom: 50px;
+}
+
+.hero-right {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-right img {
+    width: 100%;
+    max-width: 580px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 90px; 
+}
+
+
+.scroll-indicator {
+    width: 26px;
+    height: 42px;
+    border: 2px solid #222;
+    border-radius: 14px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.scroll-indicator .dot {
+    width: 4px;
+    height: 4px;
+    background-color: #444;
+    border-radius: 50%;
+    margin-top: 10px;
+}
+
+
+.team-section {
+    background: #e8e2d5;
+    padding: 100px 0;
+}
+
+.team-container {
+    max-width: 1400px;
+    margin: auto;
+    padding: 0 40px;
+    text-align: center;
+}
+
+.team-title {
+    font-size: 44px;
+    color: #111;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.team-subtitle {
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto 60px;
+    font-size: 18px;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.image-box {
+    height: 280px;
+    border-radius: 24px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.team-card h3 {
+    color: #111;
+    margin-bottom: 5px;
+    font-size: 20px;
+}
+
+.team-card p {
+    color: #777;
+    font-size: 15px;
+}
+
+
+.cta-section {
+    padding: 120px 0;
+    text-align: center;
+}
+
+.cta-title {
+    font-size: 48px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.cta-subtitle {
+    color: #999;
+    max-width: 650px;
+    margin: 0 auto 40px;
+    font-size: 18px;
+}
+
+.cta-btn {
+    background: #c6ff00;
+    color: #000;
+    padding: 16px 36px;
+    border-radius: 12px;
+    font-weight: 700;
+    display: inline-block;
+    margin-bottom: 80px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.cta-btn:hover {
+    transform: scale(1.05);
+}
+
+.cta-image img {
+    width: 100%;
+    border-radius: 60px;
+}
